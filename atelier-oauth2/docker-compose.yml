@@ -11,3 +11,6 @@ services:
     volumes:
       - keycloak_data:/opt/keycloak/data
       - ./keycloak:/opt/keycloak/data/import:ro
+
+volumes:
+  keycloak_data:
